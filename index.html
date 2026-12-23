@@ -950,6 +950,122 @@ nav{background:rgba(255,255,255,.97);transition:box-shadow .3s}
 .nut,.confetti,.chip-float,.glass-arch,.hero-logo,.bday-glass,.wordwall .tilt{will-change:auto}
 .anim-off,.anim-off *,.anim-off *::before,.anim-off *::after{animation-play-state:paused!important}
 footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
+
+/* ===== mobile layout fixes (390px audit) ===== */
+.heroK .glass-hero .hero-logo img{width:86%;height:auto;aspect-ratio:auto;padding:0;object-fit:contain;animation:none}
+/* back-to-top: hidden until scrolled, never sits over hero/first-screen text */
+.top-btn{opacity:0;pointer-events:none;transform:translateY(14px) scale(.85)}
+.top-btn.show{opacity:1;pointer-events:auto;transform:none}
+.top-btn.show:hover{transform:translateY(-5px) rotate(-8deg)}
+/* what's inside: band hugs the glass itself, label stays inside the card */
+.layer-photo img{aspect-ratio:4/4.3;padding:14px 0}
+.layer-band{left:32.5%;width:42.5%;transition:top .6s cubic-bezier(.2,.9,.25,1),height .6s cubic-bezier(.2,.9,.25,1)}
+.layer-tag{left:auto;right:12px;max-width:calc(100% - 24px);transition:top .6s cubic-bezier(.2,.9,.25,1)}
+@media(max-width:640px){
+  nav{inset:10px 12px auto}
+  .ticker{margin-top:88px}
+  section{padding:68px 18px}
+  h2{font-size:clamp(38px,11vw,46px)}
+  .sub{font-size:16.5px}
+  .kicker{font-size:12px;padding:8px 14px}
+  /* hero: badge clears the headline, chips + glass fully inside the viewport */
+  .heroK{padding:26px 16px 0}
+  .heroK .pill{font-size:11px;padding:8px 12px;max-width:100%;text-align:center}
+  .heroK h1{font-size:15.2vw;line-height:.9}
+  .heroK .glass-hero{width:min(302px,80vw);margin-top:36px}
+  .heroK .glass-hero img{padding:20px 26px 6px}
+  .badge-spin{width:74px;height:74px;top:-26px;right:-2px}
+  .hero-logo{width:76px;height:76px;bottom:-30px;margin-left:-38px;border-width:4px}
+  .chip-float{font-size:11px;padding:7px 11px 7px 8px;gap:7px}
+  .chip-float i{width:22px;height:22px;font-size:12px}
+  .chip-float small{font-size:10px}
+  .cf1{left:-10px;top:8%}
+  .cf2{right:-10px;top:31%}
+  .cf3{left:-10px;bottom:21%}
+  .cf4{right:-8px;bottom:7%}
+  .heroK .hero-cta{margin-top:52px;gap:10px}
+  .heroK .hero-cta .btn{padding:15px 22px;font-size:15px;min-height:52px}
+  .heroK .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;width:100%;margin:22px 0 46px}
+  .hero-stats div{padding:11px 6px;border-radius:18px}
+  .hero-stats b{font-size:25px}
+  .hero-stats span{font-size:10px;letter-spacing:.05em}
+  .waves{height:56px;margin-top:26px}
+  .claims{padding:16px 0}
+  .claims span{font-size:26px;padding:0 16px}
+  /* big photo */
+  .bigphoto{padding:48px 14px 2px}
+  .bigphoto .frame{border-radius:34px}
+  .bigphoto .bp-photo{aspect-ratio:4/3.6}
+  .bigphoto .bp-copy{padding:28px 24px 32px}
+  .bigphoto .bp-copy b{font-size:34px}
+  /* birthday: decorations inside, wish button wraps instead of spilling */
+  .bday{gap:58px}
+  .bday-visual{width:min(330px,82vw)}
+  .bday-calc{padding:26px 20px;margin-top:58px}
+  .wish-btn{width:100%;justify-content:center;text-align:center;white-space:normal;line-height:1.3;padding:15px 18px}
+  .age-num input{width:62px}
+  /* flavour lab */
+  .stage{border-radius:34px}
+  .flav-list button:hover{transform:none}
+  /* pairing + word wall: glass clears the note below it */
+  .pairing{padding:64px 0 16px}
+  .pair{padding:14px 20px 14px 14px}
+  .pair .emo{width:50px;height:50px;font-size:26px}
+  .pair b{font-size:19px}
+  .wordwall{padding:84px 0}
+  .wordwall .wall{font-size:15vw}
+  .wordwall .tilt{width:46vw}
+  .wordwall .note{margin-top:96px;padding:0 20px}
+  /* menu + new drops */
+  .tabs button{padding:12px 20px;font-size:15px;min-height:50px}
+  .card .ph{height:240px}
+  .new-card .ph{height:300px}
+  .new-card .body{padding:20px}
+  .new-card h3{font-size:29px}
+  .new-badge{font-size:12px;padding:9px 14px;right:12px}
+  /* what's inside */
+  .inside{gap:36px;margin-top:36px}
+  .layer-photo{border-radius:34px}
+  .layer-tag{right:10px;font-size:12.5px;padding:8px 13px}
+  .ing button{padding:15px 16px;gap:13px}
+  .ing button:hover{transform:none}
+  .ing button.on{transform:translateX(4px) rotate(-.4deg)}
+  .ing .dot{width:42px;height:42px;font-size:18px}
+  .ing b{font-size:17px}
+  /* story */
+  .first-shop{padding:24px 18px 30px}
+  .first-stamp{width:88px;height:88px;font-size:17px;right:-4px;top:-22px}
+  .first-frame figcaption{font-size:20px}
+  .slide .ph{min-height:230px}
+  .slide .txt{padding:26px 24px}
+  .slide .yr{font-size:50px}
+  .slider .controls{gap:10px}
+  .slider .arrow{width:52px;height:52px;font-size:22px}
+  .slider .count{font-size:18px}
+  /* outlets + guests + instagram */
+  .outlet-search{flex-basis:100%}
+  .outlet-filters button{padding:11px 16px;font-size:14px;min-height:46px}
+  .outlets-grid{gap:12px}
+  .outlet-card h3{font-size:19px}
+  .outlet-card .obody{padding:14px}
+  .outlet-card .orow a{padding:9px 12px;font-size:12.5px}
+  .guest-wall{gap:12px}
+  .ig-card{gap:14px;padding:20px}
+  .ig-card .ig-ico{width:60px;height:60px;border-radius:18px}
+  .ig-card .ig-ico svg{width:32px;height:32px}
+  .ig-card b{font-size:24px}
+  .lightbox{padding:16px}
+  .lightbox .lb-close{top:14px;right:14px;width:50px;height:50px}
+  .lightbox .lb-nav{width:42px;height:42px}
+  /* franchise + footer */
+  .contact-row a{padding:13px 18px;font-size:15px;min-height:50px}
+  form{padding:28px 22px}
+  footer{padding-top:48px}
+  footer .foot-ig a{padding:9px 14px;font-size:13.5px}
+  /* back-to-top: smaller, safe-area aware, clear of body text column */
+  .top-btn{width:46px;height:46px;font-size:20px;right:14px;
+    bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
 </style>
 </head>
 <body>
@@ -1241,10 +1357,10 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 520px}
       <div class="reveal d1">
         <p class="sub">Our avil milk is a concoction of mashed bananas, roasted aval (rice flakes), milk and peanuts for that extra crunch. Tap a layer — we'll show you where it lives in the glass.</p>
         <div class="ing" id="ingList">
-          <button data-top="7" data-h="16" data-tag="🥜 the crunch crown"><span class="dot">1</span><span><b>Peanuts &amp; toppings</b><small>The crunch on top — plus nuts, dates, fruits and more, 60+ ways.</small></span></button>
-          <button data-top="25" data-h="27" data-tag="🥛 chilled &amp; creamy"><span class="dot">2</span><span><b>Chilled milk</b><small>Poured fresh over everything for that smooth, cold finish.</small></span></button>
-          <button data-top="53" data-h="23" data-tag="🍌 mashed fresh daily"><span class="dot">3</span><span><b>Mashed banana</b><small>The sweet, creamy heart of the glass — ripe and fresh, every day.</small></span></button>
-          <button data-top="77" data-h="17" data-tag="🌾 roasted avil base"><span class="dot">4</span><span><b>Roasted avil</b><small>Toasted rice flakes at the bottom that soak up all the goodness.</small></span></button>
+          <button data-top="12" data-h="13" data-tag="🥜 the crunch crown"><span class="dot">1</span><span><b>Peanuts &amp; toppings</b><small>The crunch on top — plus nuts, dates, fruits and more, 60+ ways.</small></span></button>
+          <button data-top="26" data-h="22" data-tag="🥛 chilled &amp; creamy"><span class="dot">2</span><span><b>Chilled milk</b><small>Poured fresh over everything for that smooth, cold finish.</small></span></button>
+          <button data-top="50" data-h="18" data-tag="🍌 mashed fresh daily"><span class="dot">3</span><span><b>Mashed banana</b><small>The sweet, creamy heart of the glass — ripe and fresh, every day.</small></span></button>
+          <button data-top="69" data-h="12" data-tag="🌾 roasted avil base"><span class="dot">4</span><span><b>Roasted avil</b><small>Toasted rice flakes at the bottom that soak up all the goodness.</small></span></button>
         </div>
       </div>
     </div>
@@ -1652,7 +1768,6 @@ function setLayer(btn){
   band.style.top=btn.dataset.top+"%";band.style.height=btn.dataset.h+"%";
   tag.innerHTML=btn.dataset.tag;
   tag.style.top="calc("+(+btn.dataset.top+ +btn.dataset.h/2)+"% - 18px)";
-  tag.style.left="71%";
 }
 ing.addEventListener("click",function(e){
   var btn=e.target.closest("button");if(btn)setLayer(btn);
